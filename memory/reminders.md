@@ -1,6 +1,5 @@
 # Reminders
 Active reminders/to-dos with a target date. Remove once surfaced and handled.
-- 2026-12-05: Henrico County personal property tax (surfaced 12/4 as top item) installments due (accts 00500603770 and 00500595088; amounts in Paymentus portal; 10% penalty after)
 - 2026-12-07: Henrico County utility bill due (acct 0082677-01124694; amount in Paymentus portal; emailed 11/6)
 - 2026-12-14: Email Holly by 12/15 to register Maren for GS MLK Day of Service (1/18, 9-12, Skipwith)
 - 2026-12-21: Wells Fargo card ...8349 statement $864.22 due 12/22 (autopays from Prime ...4060 - confirm it posts)
@@ -10,3 +9,4 @@ Active reminders/to-dos with a target date. Remove once surfaced and handled.
 - 2026-12-07: Amex AutoPay $4,763.28 processes Tue 12/8 from WF ...5253 - confirm balance covers it
 - 2026-12-09: Brightwheel preschool invoice $491 due 12/10 (normally autopays via Citi) - confirm it posts
 - 2026-12-08: Finish activating child's Trump Account (Treasury email 12/2 - claim processed, activation pending)
+- 2026-12-14: State Farm auto renewal $1,013.98 (Sienna + XC90, policy 2510973-A23-46G) - renewal notice says coverage may be reduced; review Important Notice, bill comes separately
