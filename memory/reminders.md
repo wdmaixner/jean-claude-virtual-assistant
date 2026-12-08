@@ -5,11 +5,13 @@ Active reminders/to-dos with a target date. Remove once surfaced and handled.
 - 2026-12-15: SGES Treats for Teachers donations due 12/16; Spirit Week 12/14-18
 - 2026-12-14: Robson Landscaping invoice #94818 $203.98 due 12/15 (Pay Now link in 12/1 email)
 - 2026-12-09: Brightwheel preschool invoice $491 due 12/10 (normally autopays via Citi) - confirm it posts
-- 2026-12-08: Finish activating child's Trump Account (Treasury email 12/2 - claim processed, activation pending)
 - 2026-12-14: State Farm auto renewal $1,013.98 (Sienna + XC90, policy 2510973-A23-46G) - renewal notice says coverage may be reduced; review Important Notice, bill comes separately
 - 2026-12-09: Wyndham Holiday Lights Contest sign-up due 12/10
-- 2026-12-08: SGES Inclusive Schools Spirit Day Wed 12/9 (details in Cardinal Connections); Maren Grinch Day Thu 12/10
 - 2026-12-16: Maren 1st grade winter party Thu 12/17 1-2 PM (parents invited, no siblings)
-- 2026-12-08: VCU Health new $50 balance for Natalie (emailed 12/4)
 - 2026-12-17: SGES Snowflake Shindig Fri 12/18 (students only; dress Maren in light layers)
 - 2027-01-03: Dominion Energy $124.61 autopays 1/4 (acct 008064467965) - confirm it posts
+- 2026-12-09: Maren Grinch Day Thu 12/10
+- 2026-12-11: Register for Shady Grove UMC Children & Family Christmas Party Sun 12/13 3-6 PM (link in Pastor David email 12/7)
+- 2026-12-13: Federal Open Season deadline 12/14 midnight ET - new FEHB rule needs eligibility docs (birth/marriage certs) for added family members
+- 2027-01-15: Orlando ASTS Winter Symposium - JW Marriott Grande Lakes Jan 27-30 ($1,417.50, hotel conf # pending); Maren JetBlue FRBQUS Jan 24 - confirm dates align
+- 2027-05-18: Maren VCU Pediatric Neurology follow-up Wed 5/19 1 PM (arrive 12:45, Ewa Way)
