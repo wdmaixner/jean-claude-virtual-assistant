@@ -2,10 +2,10 @@
 Active reminders/to-dos with a target date. Remove once surfaced and handled.
 - 2026-12-14: Email Holly by 12/15 to register Maren for GS MLK Day of Service (1/18, 9-12, Skipwith)
 - 2026-12-21: Wells Fargo card ...8349 statement $864.22 due 12/22 (autopays from Prime ...4060 - confirm it posts)
-- 2026-12-15: SGES Treats for Teachers donations due 12/16; Spirit Week 12/14-18
+- 2026-12-15: SGES/PTA Treats for Teachers items due 12/16 (SignUpGenius in 12/9 room-parent email); Spirit Week 12/14-18
 - 2026-12-14: Robson Landscaping invoice #94818 $203.98 due 12/15 (Pay Now link in 12/1 email)
 - 2026-12-14: State Farm auto renewal $1,013.98 (Sienna + XC90, policy 2510973-A23-46G) - renewal notice says coverage may be reduced; review Important Notice, bill comes separately
-- 2026-12-16: Maren 1st grade winter party Thu 12/17 1-2 PM (parents invited, no siblings)
+- 2026-12-16: Maren 1st grade winter party Thu 12/17 1-2 PM (parents invited, no siblings; room parents want 4-5 volunteers - reply to 12/9 email)
 - 2026-12-17: SGES Snowflake Shindig Fri 12/18 (students only; dress Maren in light layers)
 - 2027-01-03: Dominion Energy $124.61 autopays 1/4 (acct 008064467965) - confirm it posts
 - 2026-12-11: Register for Shady Grove UMC Children & Family Christmas Party Sun 12/13 3-6 PM (link in Pastor David email 12/7)
@@ -14,3 +14,5 @@ Active reminders/to-dos with a target date. Remove once surfaced and handled.
 - 2027-05-18: Maren VCU Pediatric Neurology follow-up Wed 5/19 1 PM (arrive 12:45, Ewa Way)
 - 2026-12-21: State Farm auto autopay $249.35 scheduled 12/22 (acct 1384-4997-07) - confirm it posts
 - 2026-12-14: Decide on Center for Creative Arts (Shady Grove UMC) holiday workshops for Maren - Elves 12/19,21-23 / Winter Wonderland 12/28-30, ages 6+, $55/day, limited spots (Olins doing 12/30)
+- 2026-12-12: MHF - review Living Donor aid application forwarded by Leslie 12/9 (Project Donor)
+- 2026-12-12: Sign CBA Group NDA for the Screen Printing/Embroidery business listing
