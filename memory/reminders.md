@@ -13,8 +13,9 @@ Active reminders/to-dos with a target date. Remove once surfaced and handled.
 - 2027-05-18: Maren VCU Pediatric Neurology follow-up Wed 5/19 1 PM (arrive 12:45, Ewa Way)
 - 2026-12-21: State Farm auto autopay $249.35 scheduled 12/22 (acct 1384-4997-07) - confirm it posts
 - 2026-12-14: Decide on Center for Creative Arts (Shady Grove UMC) holiday workshops for Maren - Elves 12/19,21-23 / Winter Wonderland 12/28-30, ages 6+, $55/day, limited spots (Olins doing 12/30)
-- 2026-12-12: MHF - review Living Donor aid application forwarded by Leslie 12/9 (Project Donor)
-- 2026-12-14: Maren winter party food permission slip due 12/15 (paper form in folder or reply on ParentSquare, Kelly Daniels 12/9 post)
+- 2026-12-14: Maren winter party food permission slip due 12/15 + RSVP for Thu 12/17 1 PM party (ParentSquare, Kelly Daniels 12/9 and 12/11 posts)
 - 2026-12-14: VCU Health balance $150.00 (Natalie's MyChart, as of 12/10) - pay or confirm
 - 2026-12-14: Review CBA Group Confidential Memorandum (Screen Printing/Embroidery, Greg Valdivieso 12/10 email)
 - 2026-12-15: Hardwood floors (Vinh Chau, Loxton Ct) proposed Wed 12/16 10-10:30 visit - confirm Natalie accepted
+- 2026-12-14: MySchoolBucks FINAL low-balance notice - Maren $18.35 (12/11, to Natalie) - confirm autopay refilled
+- 2026-12-28: Wyndham 2027 dues rise to $300/qtr - raise KliknPay autopay limit (currently $274) before the Jan payment
