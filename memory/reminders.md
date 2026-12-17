@@ -1,7 +1,6 @@
 # Reminders
 Active reminders/to-dos with a target date. Remove once surfaced and handled.
 - 2026-12-21: Wells Fargo card ...8349 statement $864.22 due 12/22 (autopays from Prime ...4060 - confirm it posts)
-- 2026-12-17: SGES Snowflake Shindig Fri 12/18 (students only; dress Maren in light layers)
 - 2027-01-03: Dominion Energy $124.61 autopays 1/4 (acct 008064467965) - confirm it posts
 - 2027-01-15: Orlando ASTS Winter Symposium - JW Marriott Grande Lakes Jan 27-30 ($1,417.50, hotel conf # pending); Maren JetBlue FRBQUS Jan 24 - confirm dates align
 - 2027-05-18: Maren VCU Pediatric Neurology follow-up Wed 5/19 1 PM (arrive 12:45, Ewa Way)
@@ -12,3 +11,4 @@ Active reminders/to-dos with a target date. Remove once surfaced and handled.
 - 2026-12-18: Commonwealth Oral & Facial Surgery balance due for Maren (12/11 reminder to Natalie, amount only on portal) - pay or confirm
 - 2026-12-27: Maren Commonwealth Oral & Facial Surgery (Westerre Commons) appt Mon 12/28 8:40 AM - confirm via Intiveo email
 - 2027-01-15: MHF - draft Title + Objectives for Bruce Blessing's INTEGRIS (OKC, Joshua Overton) living-donor talk 9/24/27; bio/picture/financial disclosure also due by Feb; PowerPoint due Jul/Aug (Leslie fwd 12/15)
+- 2027-01-05: Willow Lawn Eye Care - Will's contact lens prescription expired (12/16 notice); book an eye exam
