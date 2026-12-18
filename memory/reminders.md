@@ -7,8 +7,7 @@ Active reminders/to-dos with a target date. Remove once surfaced and handled.
 - 2026-12-21: State Farm auto autopay $249.35 scheduled 12/22 (acct 1384-4997-07) - confirm it posts
 - 2026-12-28: Wyndham 2027 dues rise to $300/qtr - raise KliknPay autopay limit (currently $274) before the Jan payment
 - 2026-12-31: GS cookie program starts 1/2 (initial orders due 1/26) - Parent/Guardian Cookie Agreement must be signed first; volunteers wanted Feb 11-14
-- 2026-12-18: VCU Health $50.00 payment due soon (Natalie MyChart, 12/13 notice) - pay or confirm
-- 2026-12-18: Commonwealth Oral & Facial Surgery balance due for Maren (12/11 reminder to Natalie, amount only on portal) - pay or confirm
 - 2026-12-27: Maren Commonwealth Oral & Facial Surgery (Westerre Commons) appt Mon 12/28 8:40 AM - confirm via Intiveo email
 - 2027-01-15: MHF - draft Title + Objectives for Bruce Blessing's INTEGRIS (OKC, Joshua Overton) living-donor talk 9/24/27; bio/picture/financial disclosure also due by Feb; PowerPoint due Jul/Aug (Leslie fwd 12/15)
 - 2027-01-05: Willow Lawn Eye Care - Will's contact lens prescription expired (12/16 notice); book an eye exam
+- 2027-01-13: Natalie River Run Dental (Short Pump) appt Thu 1/14 (Axle booking 12/17)
