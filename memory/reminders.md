@@ -2,7 +2,7 @@
 Active reminders/to-dos with a target date. Remove once surfaced and handled.
 - 2026-12-21: Wells Fargo card ...8349 statement $864.22 due 12/22 (autopays from Prime ...4060 - confirm it posts)
 - 2027-01-03: Dominion Energy $124.61 autopays 1/4 (acct 008064467965) - confirm it posts
-- 2027-01-15: Orlando ASTS Winter Symposium - JW Marriott Grande Lakes Jan 27-30 ($1,417.50, hotel conf # pending); Maren JetBlue FRBQUS Jan 24 - confirm dates align
+- 2027-01-15: Orlando ASTS Winter Symposium - JW Marriott Grande Lakes Jan 27-30 ($1,417.50, hotel conf # pending); Maren JetBlue FRBQUS Jan 24 - confirm dates align. CONFLICT: Will's VCU Oncology Supportive Care follow-up Wed 1/27 4:30 PM (Valentina Lucas, Massey; 804-828-3060) - reschedule (flagged 12/19)
 - 2027-05-18: Maren VCU Pediatric Neurology follow-up Wed 5/19 1 PM (arrive 12:45, Ewa Way)
 - 2026-12-21: State Farm auto autopay $249.35 scheduled 12/22 (acct 1384-4997-07) - confirm it posts
 - 2026-12-28: Wyndham 2027 dues rise to $300/qtr - raise KliknPay autopay limit (currently $274) before the Jan payment
@@ -11,3 +11,5 @@ Active reminders/to-dos with a target date. Remove once surfaced and handled.
 - 2027-01-15: MHF - draft Title + Objectives for Bruce Blessing's INTEGRIS (OKC, Joshua Overton) living-donor talk 9/24/27; bio/picture/financial disclosure also due by Feb; PowerPoint due Jul/Aug (Leslie fwd 12/15)
 - 2027-01-05: Willow Lawn Eye Care - Will's contact lens prescription expired (12/16 notice); book an eye exam
 - 2027-01-13: Natalie River Run Dental (Short Pump) appt Thu 1/14 (Axle booking 12/17)
+- 2027-01-02: ERC (VA DMV tolls) statement $8.23 due 1/3/27 (acct 8599559, driveerc.com)
+- 2027-01-04: Maren MySchoolBucks balance low ($7.85 on 12/18) - confirm autopay refilled before school resumes
