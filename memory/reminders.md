@@ -12,4 +12,4 @@ Active reminders/to-dos with a target date. Remove once surfaced and handled.
 - 2027-01-05: Willow Lawn Eye Care - Will's contact lens prescription expired (12/16 notice); book an eye exam
 - 2027-01-13: Natalie River Run Dental (Short Pump) appt Thu 1/14 (Axle booking 12/17)
 - 2027-01-02: ERC (VA DMV tolls) statement $8.23 due 1/3/27 (acct 8599559, driveerc.com)
-- 2027-01-04: Maren MySchoolBucks balance low ($7.85 on 12/18) - confirm autopay refilled before school resumes
+- 2026-12-22: Pick up Picta/CVS photo order H6WWXX4R (ready 12/19; 30-day pickup window)
