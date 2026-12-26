@@ -16,3 +16,4 @@ Active reminders/to-dos with a target date. Remove once surfaced and handled.
 - 2027-01-13: Sir Grout quote $1,591.25 (12105 Loxton Ct tile) expires 1/20/27 - decide/sign (Kevin Bunting)
 - 2026-12-30: Kids' Trump Account 2026 contributions must be in by 8 PM ET 12/31 (optional)
 - 2027-01-07: Amex Delta Platinum ...4007 payment due Fri 1/8 (statement $7,360.54, minimum $137.64) - confirm autopay posts
+- 2027-01-07: Verizon Wireless $131.61 autopays Fri 1/8 (acct ...1400-00001; separate from the $103.98 home bill) - confirm it posts
