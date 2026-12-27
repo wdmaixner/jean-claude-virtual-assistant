@@ -5,7 +5,6 @@ Active reminders/to-dos with a target date. Remove once surfaced and handled.
 - 2027-05-18: Maren VCU Pediatric Neurology follow-up Wed 5/19 1 PM (arrive 12:45, Ewa Way)
 - 2026-12-28: Wyndham 2027 dues rise to $300/qtr - raise KliknPay autopay limit (currently $274) before the Jan payment
 - 2026-12-31: GS cookie program starts 1/2 (initial orders due 1/26) - Parent/Guardian Cookie Agreement must be signed first; volunteers wanted Feb 11-14
-- 2026-12-27: Maren Commonwealth Oral & Facial Surgery (Westerre Commons, 804-354-1600) Mon 12/28 8:40 AM - arrive 7:40 with oral Versed, no food/drink 8 hrs; confirm it is still on (a separate 1/11 appt email arrived 12/22; surfaced 12/22-12/25, unresolved)
 - 2027-01-15: MHF - draft Title + Objectives for Bruce Blessing's INTEGRIS (OKC, Joshua Overton) living-donor talk 9/24/27; bio/picture/financial disclosure also due by Feb; PowerPoint due Jul/Aug (Leslie fwd 12/15)
 - 2027-01-05: Willow Lawn Eye Care - Will's contact lens prescription expired (12/16 notice); book an eye exam
 - 2027-01-13: Natalie River Run Dental (Short Pump) appt Thu 1/14 (Axle booking 12/17)
